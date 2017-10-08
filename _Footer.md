@@ -1,0 +1,1 @@
+[[Getting started|Getting-Started]] - [API Reference](https://andergoig.github.io/SwiftInstagram) - [[FAQ]]
