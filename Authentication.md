@@ -32,4 +32,4 @@ api.login(navController: ..., scopes: [.likes, .comments], redirectURI: ... )
 ```
 
 ## Next
-Let's go! :sunglasses: Now you can start [[getting some data|Data-Retrieval]] from Instagram.
+Let's go! :sunglasses: Now you can start [[requesting some data|Data-Retrieval]] from Instagram.
