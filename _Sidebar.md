@@ -1,4 +1,3 @@
-## [[Home]]
 ## Getting Started
 * [[Getting Started with SwiftInstagram|Getting-Started]]
     * [[Installation]]
