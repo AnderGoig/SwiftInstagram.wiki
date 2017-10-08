@@ -30,3 +30,6 @@ You can also specify the [login permissions](https://www.instagram.com/developer
 ```swift
 api.login(navController: ..., scopes: [.likes, .comments], redirectURI: ... )
 ```
+
+## Next
+Let's go! :sunglasses: Now you can start [[getting some data|Data-Retrieval]] from Instagram.
