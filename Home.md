@@ -1,7 +1,5 @@
 # Welcome to the SwiftInstagram wiki!
 
-![SwiftInstagram Logo](https://rawgit.com/AnderGoig/SwiftInstagram/develop/.assets/SwiftInstagram-Logo.png)
-
 ## Getting Started
 * [[Getting Started with SwiftInstagram|Getting-Started]]
     * [[Installation]]
