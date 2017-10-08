@@ -1,3 +1,3 @@
-* [[Installation|Installation-Guide]]
-* [[Authentication]]
-* [[Data retrieval]]
+1. [[Installation|Installation-Guide]]
+1. [[Authentication]]
+1. [[Data retrieval]]
