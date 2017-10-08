@@ -1,7 +1,7 @@
 ## Getting Started
 * [[Getting Started with SwiftInstagram|]]
-    * [[Install SwiftInstagram|]]
-    * [[Cheat Sheet|]]
+    * [[Install SwiftInstagram|Installation-Guide]]
+    * [[Cheat Sheet]]
 * [API Reference](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html)
 
 ## Information
