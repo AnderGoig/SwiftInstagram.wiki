@@ -1,1 +1,1 @@
-[[Getting started|Getting-Started]] - [API Reference](https://andergoig.github.io/SwiftInstagram) - [[FAQ]]
+[[Installation|Installation-Guide]] - [[Authentication]] - [[Data Retrieval]] - [API Reference](https://andergoig.github.io/SwiftInstagram) - [[FAQ]]
