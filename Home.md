@@ -2,9 +2,9 @@
 
 ## Getting Started
 * [[Getting Started with SwiftInstagram|Getting-Started]]
-    * [[Installation]]
+    * [[Installation|Installation-Guide]]
     * [[Authentication]]
-    * [[Data retrieval]]
+    * [[Data Retrieval]]
 * [API Reference](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html)
 
 ## Communication
