@@ -6,7 +6,7 @@ Learn how to integrate this library into your project by following these guides.
     * [[Installation|Installation-Guide]]
     * [[Authentication]]
     * [[Data Retrieval]]
-* [API Reference](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html)
+* [API Reference](https://andergoig.github.io/SwiftInstagram)
 
 ## Communication
 * [[FAQ]]
