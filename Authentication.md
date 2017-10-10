@@ -12,7 +12,7 @@ Then, copy the **Client ID** from your client and paste it inside your `Info.pli
 let api = Instagram.shared
 
 // Login
-api.login(navController: navigationController!, redirectURI: "YOUR REDIRECTION URI GOES HERE", success: {
+api.login(navController: navigationController!, success: {
     // Do your stuff here ...
 }, failure: { error in
     print(error)
@@ -28,7 +28,7 @@ api.logout()
 You can also specify the [login permissions](https://www.instagram.com/developer/authorization/) with the optional `scopes` parameter. By default, it is set to basic access, however, you can request multiple scopes at once:
 
 ```swift
-api.login(navController: ..., scopes: [.likes, .comments], redirectURI: ... )
+api.login(navController: ..., scopes: [.likes, .comments], ... )
 ```
 
 ## Next
