@@ -15,7 +15,7 @@ let api = Instagram.shared
 api.login(navController: navigationController!, success: {
     // Do your stuff here ...
 }, failure: { error in
-    print(error)
+    print(error.localizedDescription)
 })
 
 // Returns whether a session is currently available or not
