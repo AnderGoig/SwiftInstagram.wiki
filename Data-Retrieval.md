@@ -13,61 +13,108 @@ api.recentMedia(fromUser: "self", count: 5, success: { (mediaSet) in
 #### Users - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/User%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/users/)
 
 ```swift
-api.user(_ userId: String, success: SuccessHandler<InstagramUser>? = default, failure: FailureHandler? = default)
-api.recentMedia(fromUser userId: String, maxId: String = default, minId: String = default, count: Int = default, success: SuccessHandler<[InstagramMedia]>? = default, failure: FailureHandler? = default)
-api.userLikedMedia(maxLikeId: String = default, count: Int = default, success: SuccessHandler<[InstagramMedia]>? = default, failure: FailureHandler? = default)
-api.search(user query: String, count: Int = default, success: SuccessHandler<[InstagramUser]>? = default, failure: FailureHandler? = default)
+/// Get information about a user.
+api.user(_ userId: String, success: SuccessHandler<InstagramUser>?, failure: FailureHandler?)
+
+/// Get the most recent media published by a user.
+api.recentMedia(fromUser userId: String, maxId: String? = default, minId: String? = default, count: Int? = default, success: SuccessHandler<[InstagramMedia]>?, failure: FailureHandler?)
+
+/// Get the list of recent media liked by your own user.
+api.userLikedMedia(maxLikeId: String? = default, count: Int? = default, success: SuccessHandler<[InstagramMedia]>?, failure: FailureHandler?)
+
+/// Get a list of users matching the query.
+api.search(user query: String, count: Int? = default, success: SuccessHandler<[InstagramUser]>?, failure: FailureHandler?)
 ```
 
 #### Relationships - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/Relationship%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/relationships/)
 
 ```swift
-api.userFollows(success: SuccessHandler<[InstagramUser]>? = default, failure: FailureHandler? = default)
-api.userFollowers(success: SuccessHandler<[InstagramUser]>? = default, failure: FailureHandler? = default)
-api.userRequestedBy(success: SuccessHandler<[InstagramUser]>? = default, failure: FailureHandler? = default)
-api.userRelationship(withUser userId: String, success: SuccessHandler<InstagramRelationship>? = default, failure: FailureHandler? = default)
-api.follow(user userId: String, success: SuccessHandler<InstagramRelationship>? = default, failure: FailureHandler? = default)
-api.unfollow(user userId: String, success: SuccessHandler<InstagramRelationship>? = default, failure: FailureHandler? = default)
-api.approveRequest(fromUser userId: String, success: SuccessHandler<InstagramRelationship>? = default, failure: FailureHandler? = default)
-api.ignoreRequest(fromUser userId: String, success: SuccessHandler<InstagramRelationship>? = default, failure: FailureHandler? = default)
+/// Get the list of users this user follows.
+api.userFollows(success: SuccessHandler<[InstagramUser]>?, failure: FailureHandler?)
+
+/// Get the list of users this user is followed by.
+api.userFollowers(success: SuccessHandler<[InstagramUser]>?, failure: FailureHandler?)
+
+/// List the users who have requested this user's permission to follow.
+api.userRequestedBy(success: SuccessHandler<[InstagramUser]>?, failure: FailureHandler?)
+
+/// Get information about a relationship to another user.
+api.userRelationship(withUser userId: String, success: SuccessHandler<InstagramRelationship>?, failure: FailureHandler?)
+
+/// Follows the target user.
+api.follow(user userId: String, success: SuccessHandler<InstagramRelationship>?, failure: FailureHandler?)
+
+/// Unfollows the target user.
+api.unfollow(user userId: String, success: SuccessHandler<InstagramRelationship>?, failure: FailureHandler?)
+
+/// Approve the target user's request.
+api.approveRequest(fromUser userId: String, success: SuccessHandler<InstagramRelationship>?, failure: FailureHandler?)
+
+/// Ignore the target user's request.
+api.ignoreRequest(fromUser userId: String, success: SuccessHandler<InstagramRelationship>?, failure: FailureHandler?)
 ```
 
 #### Media - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/Media%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/media/)
 
 ```swift
-api.media(withId id: String, success: SuccessHandler<InstagramMedia>? = default, failure: FailureHandler? = default)
-api.media(withShortcode shortcode: String, success: SuccessHandler<InstagramMedia>? = default, failure: FailureHandler? = default)
-api.searchMedia(lat: Double = default, lng: Double = default, distance: Int = default, success: SuccessHandler<[InstagramMedia]>? = default, failure: FailureHandler? = default)
+/// Get information about a media object.
+api.media(withId id: String, success: SuccessHandler<InstagramMedia>?, failure: FailureHandler?)
+
+/// Get information about a media object.
+api.media(withShortcode shortcode: String, success: SuccessHandler<InstagramMedia>?, failure: FailureHandler?)
+
+/// Search for recent media in a given area.
+api.searchMedia(lat: Double? = default, lng: Double? = default, distance: Int? = default, success: SuccessHandler<[InstagramMedia]>?, failure: FailureHandler?)
 ```
 
 #### Comments - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/Comment%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/comments/)
 
 ```swift
-api.comments(fromMedia mediaId: String, success: SuccessHandler<[InstagramComment]>? = default, failure: FailureHandler? = default)
-api.createComment(onMedia mediaId: String, text: String, failure: FailureHandler? = default)
-api.deleteComment(_ commentId: String, onMedia mediaId: String, failure: FailureHandler? = default)
+/// Get a list of recent comments on a media object.
+api.comments(fromMedia mediaId: String, success: SuccessHandler<[InstagramComment]>?, failure: FailureHandler?)
+
+/// Create a comment on a media object.
+api.createComment(onMedia mediaId: String, text: String, failure: FailureHandler?)
+
+/// Remove a comment either on the authenticated user's media object or authored by the authenticated user.
+api.deleteComment(_ commentId: String, onMedia mediaId: String, failure: FailureHandler?)
 ```
 
 #### Likes - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/Like%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/likes/)
 
 ```swift
-api.likes(inMedia mediaId: String, success: SuccessHandler<[InstagramUser]>? = default, failure: FailureHandler? = default)
-api.like(media mediaId: String, failure: FailureHandler? = default)
-api.unlike(media mediaId: String, failure: FailureHandler? = default)
+/// Get a list of users who have liked this media.
+api.likes(inMedia mediaId: String, success: SuccessHandler<[InstagramUser]>?, failure: FailureHandler?)
+
+/// Set a like on this media by the currently authenticated user.
+api.like(media mediaId: String, failure: FailureHandler?)
+
+/// Remove a like on this media by the currently authenticated user.
+api.unlike(media mediaId: String, failure: FailureHandler?)
 ```
 
 #### Tags - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/Tag%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/tags/)
 
 ```swift
-api.tag(_ tagName: String, success: SuccessHandler<InstagramTag>? = default, failure: FailureHandler? = default)
-api.recentMedia(withTag tagName: String, maxTagId: String = default, minTagId: String = default, count: Int = default, success: SuccessHandler<[InstagramMedia]>? = default, failure: FailureHandler? = default)
-api.search(tag query: String, success: SuccessHandler<[InstagramTag]>? = default, failure: FailureHandler? = default)
+/// Get information about a tag object.
+api.tag(_ tagName: String, success: SuccessHandler<InstagramTag>?, failure: FailureHandler?)
+
+/// Get a list of recently tagged media.
+api.recentMedia(withTag tagName: String, maxTagId: String? = default, minTagId: String? = default, count: Int? = default, success: SuccessHandler<[InstagramMedia]>?, failure: FailureHandler?)
+
+/// Search for tags by name.
+api.search(tag query: String, success: SuccessHandler<[InstagramTag]>?, failure: FailureHandler?)
 ```
 
 #### Locations - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/Location%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/locations/)
 
 ```swift
-api.location(_ locationId: String, success: SuccessHandler<InstagramLocation>? = default, failure: FailureHandler? = default)
-api.recentMedia(forLocation locationId: String, maxId: String = default, minId: String = default, success: SuccessHandler<[InstagramMedia]>? = default, failure: FailureHandler? = default)
-api.searchLocation(lat: Double = default, lng: Double = default, distance: Int = default, facebookPlacesId: String = default, success: SuccessHandler<[InstagramLocation]>? = default, failure: FailureHandler? = default)
+/// Get information about a location.
+api.location(_ locationId: String, success: SuccessHandler<InstagramLocation>?, failure: FailureHandler?)
+
+/// Get a list of recent media objects from a given location.
+api.recentMedia(forLocation locationId: String, maxId: String? = default, minId: String? = default, success: SuccessHandler<[InstagramMedia]>?, failure: FailureHandler?)
+
+/// Search for a location by geographic coordinate.
+api.searchLocation(lat: Double? = default, lng: Double? = default, distance: Int? = default, facebookPlacesId: String? = default, success: SuccessHandler<[InstagramLocation]>?, failure: FailureHandler?)
 ```
