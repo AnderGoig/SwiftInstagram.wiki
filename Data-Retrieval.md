@@ -1,4 +1,4 @@
-All of the following functions are very similar and straightforward, here's an example of retrieving recent media:
+All of the following functions are very similar and straightforward, here's an **example** of retrieving recent media:
 
 ```swift
 let api = Instagram.shared
