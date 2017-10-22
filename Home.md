@@ -1,3 +1,5 @@
+![Logo](https://rawgit.com/AnderGoig/SwiftInstagram/develop/.assets/SwiftInstagram-Logo.png)
+
 # Welcome to the SwiftInstagram wiki!
 Learn how to integrate this library into your project by following these guides.
 
