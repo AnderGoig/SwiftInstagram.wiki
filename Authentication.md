@@ -3,7 +3,7 @@ SwiftInstagram uses client side (implicit) authentication, so you must **uncheck
 Copy the **Client ID** from your client and paste it inside your `Info.plist` file with `InstagramClientId` as the key. Do the same with your **redirection URI** and the `InstagramRedirectURI` key.
 
 <p align="center">
-    <img src="https://rawgit.com/AnderGoig/SwiftInstagram/develop/.assets/Info.plist-File.png" alt="Info.plist">
+    <img src="https://rawgit.com/AnderGoig/SwiftInstagram/master/.assets/Info.plist-File.png" alt="Info.plist">
 </p>
 
 ### Authentication
