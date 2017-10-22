@@ -13,3 +13,5 @@
 
 ## Information
 * [Changelog](https://github.com/AnderGoig/SwiftInstagram/blob/master/CHANGELOG.md)
+* [Contributing](https://github.com/AnderGoig/SwiftInstagram/blob/master/.github/CONTRIBUTING.md)
+* [License](https://github.com/AnderGoig/SwiftInstagram/blob/master/LICENSE)
