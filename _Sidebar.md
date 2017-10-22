@@ -1,6 +1,6 @@
 ## Reference
 * [[Home]]
-* [[Getting Started with SwiftInstagram|Getting-Started]]
+* [[Getting Started]]
     * [[Installation|Installation-Guide]]
     * [[Authentication]]
     * [[Data Retrieval]]
