@@ -2,7 +2,7 @@
 Learn how to integrate this library into your project by following these guides.
 
 ## Getting Started
-* [[Getting Started with SwiftInstagram|Getting-Started]]
+* [[Getting Started|Getting-Started]]
     * [[Installation|Installation-Guide]]
     * [[Authentication]]
     * [[Data Retrieval]]
