@@ -12,14 +12,14 @@ Copy the **Client ID** from your client and paste it inside your `Info.plist` fi
 let api = Instagram.shared
 
 // Login
-api.login(navController: navigationController!, success: {
+api.login(from: navigationController!, success: {
     // Do your stuff here ...
 }, failure: { error in
     print(error.localizedDescription)
 })
 
-// Returns whether a session is currently available or not
-let _ = api.isSessionValid()
+// Returns whether a user is currently authenticated or not
+let _ = api.isAuthenticated
 
 // Logout
 api.logout()
@@ -28,7 +28,7 @@ api.logout()
 You can also specify the [login permissions](https://www.instagram.com/developer/authorization/) with the optional `scopes` parameter. By default, it is set to `basic` access, however, you can request multiple scopes at once:
 
 ```swift
-api.login(navController: ..., scopes: [.likes, .comments], ... )
+api.login(from: ..., withScopes: [.likes, .comments, .followerList], ... )
 ```
 
 ## Next
