@@ -116,5 +116,5 @@ api.location(_ locationId: String, success: SuccessHandler<InstagramLocation>?, 
 api.recentMedia(forLocation locationId: String, maxId: String? = default, minId: String? = default, success: SuccessHandler<[InstagramMedia]>?, failure: FailureHandler?)
 
 /// Search for a location by geographic coordinate.
-api.searchLocation(lat: Double? = default, lng: Double? = default, distance: Int? = default, facebookPlacesId: String? = default, success: SuccessHandler<[InstagramLocation]>?, failure: FailureHandler?)
+api.searchLocation(coordinates: CLLocationCoordinate2D? = default, distance: Int? = default, facebookPlacesId: String? = default, success: SuccessHandler<[InstagramLocation<String>]>?, failure: FailureHandler?)
 ```
