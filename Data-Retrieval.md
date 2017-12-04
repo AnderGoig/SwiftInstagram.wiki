@@ -17,13 +17,13 @@ api.recentMedia(fromUser: "self", count: 5, success: { mediaSet in
 api.user(_ userId: String, success: SuccessHandler<InstagramUser>?, failure: FailureHandler?)
 
 /// Get the most recent media published by a user.
-api.recentMedia(fromUser userId: String, maxId: String? = default, minId: String? = default, count: Int? = default, success: SuccessHandler<[InstagramMedia]>?, failure: FailureHandler?)
+api.recentMedia(fromUser userId: String, maxId: String? = nil, minId: String? = nil, count: Int? = nil, success: SuccessHandler<[InstagramMedia]>?, failure: FailureHandler?)
 
 /// Get the list of recent media liked by your own user.
-api.userLikedMedia(maxLikeId: String? = default, count: Int? = default, success: SuccessHandler<[InstagramMedia]>?, failure: FailureHandler?)
+api.userLikedMedia(maxLikeId: String? = nil, count: Int? = nil, success: SuccessHandler<[InstagramMedia]>?, failure: FailureHandler?)
 
 /// Get a list of users matching the query.
-api.search(user query: String, count: Int? = default, success: SuccessHandler<[InstagramUser]>?, failure: FailureHandler?)
+api.search(user query: String, count: Int? = nil, success: SuccessHandler<[InstagramUser]>?, failure: FailureHandler?)
 ```
 
 #### Relationships - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/Relationship%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/relationships/)
@@ -64,7 +64,7 @@ api.media(withId id: String, success: SuccessHandler<InstagramMedia>?, failure: 
 api.media(withShortcode shortcode: String, success: SuccessHandler<InstagramMedia>?, failure: FailureHandler?)
 
 /// Search for recent media in a given area.
-api.searchMedia(lat: Double? = default, lng: Double? = default, distance: Int? = default, success: SuccessHandler<[InstagramMedia]>?, failure: FailureHandler?)
+api.searchMedia(lat: Double? = nil, lng: Double? = nil, distance: Int? = nil, success: SuccessHandler<[InstagramMedia]>?, failure: FailureHandler?)
 ```
 
 #### Comments - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/Comment%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/comments/)
@@ -100,7 +100,7 @@ api.unlike(media mediaId: String, failure: FailureHandler?)
 api.tag(_ tagName: String, success: SuccessHandler<InstagramTag>?, failure: FailureHandler?)
 
 /// Get a list of recently tagged media.
-api.recentMedia(withTag tagName: String, maxTagId: String? = default, minTagId: String? = default, count: Int? = default, success: SuccessHandler<[InstagramMedia]>?, failure: FailureHandler?)
+api.recentMedia(withTag tagName: String, maxTagId: String? = nil, minTagId: String? = nil, count: Int? = nil, success: SuccessHandler<[InstagramMedia]>?, failure: FailureHandler?)
 
 /// Search for tags by name.
 api.search(tag query: String, success: SuccessHandler<[InstagramTag]>?, failure: FailureHandler?)
@@ -113,8 +113,8 @@ api.search(tag query: String, success: SuccessHandler<[InstagramTag]>?, failure:
 api.location(_ locationId: String, success: SuccessHandler<InstagramLocation>?, failure: FailureHandler?)
 
 /// Get a list of recent media objects from a given location.
-api.recentMedia(forLocation locationId: String, maxId: String? = default, minId: String? = default, success: SuccessHandler<[InstagramMedia]>?, failure: FailureHandler?)
+api.recentMedia(forLocation locationId: String, maxId: String? = nil, minId: String? = nil, success: SuccessHandler<[InstagramMedia]>?, failure: FailureHandler?)
 
 /// Search for a location by geographic coordinate.
-api.searchLocation(coordinates: CLLocationCoordinate2D? = default, distance: Int? = default, facebookPlacesId: String? = default, success: SuccessHandler<[InstagramLocation<String>]>?, failure: FailureHandler?)
+api.searchLocation(coordinates: CLLocationCoordinate2D? = nil, distance: Int? = nil, facebookPlacesId: String? = nil, success: SuccessHandler<[InstagramLocation<String>]>?, failure: FailureHandler?)
 ```
