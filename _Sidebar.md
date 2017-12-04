@@ -7,7 +7,6 @@
 * [API Reference](https://andergoig.github.io/SwiftInstagram)
 
 ## Communication
-* [[FAQ]]
 * [Submit an issue](https://github.com/AnderGoig/SwiftInstagram/issues/new)
 * [Open a pull request](https://github.com/AnderGoig/SwiftInstagram/compare)
 
