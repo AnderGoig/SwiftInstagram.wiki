@@ -25,7 +25,7 @@ let _ = api.isAuthenticated
 api.logout()
 ```
 
-You can also specify the [login permissions](https://www.instagram.com/developer/authorization/) with the optional `withScopes` parameter. By default, it is set to `basic` access, however, you can request multiple scopes at once:
+You can also specify the [login permissions](https://www.instagram.com/developer/authorization/) with the optional `withScopes` parameter. By default, it is set to `.basic` access, however, you can request multiple scopes at once:
 
 ```swift
 api.login(from: ..., withScopes: [.likes, .comments, .followerList], ... )
