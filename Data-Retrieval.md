@@ -10,7 +10,7 @@ api.recentMedia(fromUser: "self", count: 5, success: { mediaSet in
 })
 ```
 
-#### Users - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/User%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/users/)
+#### User Endpoints - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/User%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/users/)
 
 ```swift
 /// Get information about a user.
@@ -26,7 +26,7 @@ api.userLikedMedia(maxLikeId: String? = nil, count: Int? = nil, success: Success
 api.search(user query: String, count: Int? = nil, success: SuccessHandler<[InstagramUser]>?, failure: FailureHandler?)
 ```
 
-#### Relationships - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/Relationship%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/relationships/)
+#### Relationship Endpoints - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/Relationship%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/relationships/)
 
 ```swift
 /// Get the list of users this user follows.
@@ -54,7 +54,7 @@ api.approveRequest(fromUser userId: String, success: SuccessHandler<InstagramRel
 api.ignoreRequest(fromUser userId: String, success: SuccessHandler<InstagramRelationship>?, failure: FailureHandler?)
 ```
 
-#### Media - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/Media%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/media/)
+#### Media Endpoints - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/Media%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/media/)
 
 ```swift
 /// Get information about a media object.
@@ -67,7 +67,7 @@ api.media(withShortcode shortcode: String, success: SuccessHandler<InstagramMedi
 api.searchMedia(lat: Double? = nil, lng: Double? = nil, distance: Int? = nil, success: SuccessHandler<[InstagramMedia]>?, failure: FailureHandler?)
 ```
 
-#### Comments - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/Comment%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/comments/)
+#### Comment Endpoints - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/Comment%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/comments/)
 
 ```swift
 /// Get a list of recent comments on a media object.
@@ -80,7 +80,7 @@ api.createComment(onMedia mediaId: String, text: String, failure: FailureHandler
 api.deleteComment(_ commentId: String, onMedia mediaId: String, failure: FailureHandler?)
 ```
 
-#### Likes - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/Like%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/likes/)
+#### Like Endpoints - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/Like%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/likes/)
 
 ```swift
 /// Get a list of users who have liked this media.
@@ -93,7 +93,7 @@ api.like(media mediaId: String, failure: FailureHandler?)
 api.unlike(media mediaId: String, failure: FailureHandler?)
 ```
 
-#### Tags - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/Tag%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/tags/)
+#### Tag Endpoints - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/Tag%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/tags/)
 
 ```swift
 /// Get information about a tag object.
@@ -106,7 +106,7 @@ api.recentMedia(withTag tagName: String, maxTagId: String? = nil, minTagId: Stri
 api.search(tag query: String, success: SuccessHandler<[InstagramTag]>?, failure: FailureHandler?)
 ```
 
-#### Locations - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/Location%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/locations/)
+#### Location Endpoints - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/Location%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/locations/)
 
 ```swift
 /// Get information about a location.
