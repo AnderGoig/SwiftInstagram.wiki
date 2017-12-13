@@ -13,13 +13,13 @@ api.recentMedia(fromUser: "self", count: 5, success: { mediaList in
 #### User Endpoints - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/User%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/users/)
 
 ```swift
-/// Get information about a user.
+/// Get information about a user (use "self" to reference the currently authenticated user).
 api.user(_ userId: String, success: SuccessHandler<InstagramUser>?, failure: FailureHandler?)
 
-/// Get the most recent media published by a user.
+/// Get the most recent media published by a user (use "self" to reference the currently authenticated user).
 api.recentMedia(fromUser userId: String, maxId: String? = nil, minId: String? = nil, count: Int? = nil, success: SuccessHandler<[InstagramMedia]>?, failure: FailureHandler?)
 
-/// Get the list of recent media liked by your own user.
+/// Get the list of recent media liked by the currently authenticated user.
 api.userLikedMedia(maxLikeId: String? = nil, count: Int? = nil, success: SuccessHandler<[InstagramMedia]>?, failure: FailureHandler?)
 
 /// Get a list of users matching the query.
