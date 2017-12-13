@@ -3,7 +3,7 @@ All of the following functions are very similar and straightforward, here's an *
 ```swift
 let api = Instagram.shared
 
-api.recentMedia(fromUser: "self", count: 5, success: { mediaSet in
+api.recentMedia(fromUser: "self", count: 5, success: { mediaList in
     // Do your stuff here ...
 }, failure: { error in
     print(error.localizedDescription)
