@@ -63,8 +63,11 @@ api.media(withId id: String, success: SuccessHandler<InstagramMedia>?, failure: 
 /// Get information about a media object.
 api.media(withShortcode shortcode: String, success: SuccessHandler<InstagramMedia>?, failure: FailureHandler?)
 
-/// Search for recent media in a given area.
+/// Search for recent media in a given area (with latitude and longitude).
 api.searchMedia(lat: Double? = nil, lng: Double? = nil, distance: Int? = nil, success: SuccessHandler<[InstagramMedia]>?, failure: FailureHandler?)
+
+/// Search for recent media in a given area (with coordinates).
+api.searchMedia(coordinates: CLLocationCoordinate2D? = nil, distance: Int? = nil, success: SuccessHandler<[InstagramMedia]>?, failure: FailureHandler?)
 ```
 
 #### Comment Endpoints - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/Comment%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/comments/)
@@ -74,10 +77,10 @@ api.searchMedia(lat: Double? = nil, lng: Double? = nil, distance: Int? = nil, su
 api.comments(fromMedia mediaId: String, success: SuccessHandler<[InstagramComment]>?, failure: FailureHandler?)
 
 /// Create a comment on a media object.
-api.createComment(onMedia mediaId: String, text: String, failure: FailureHandler?)
+api.createComment(onMedia mediaId: String, text: String, success: SuccessHandler<InstagramComment>?, failure: FailureHandler?)
 
 /// Remove a comment either on the authenticated user's media object or authored by the authenticated user.
-api.deleteComment(_ commentId: String, onMedia mediaId: String, failure: FailureHandler?)
+api.deleteComment(_ commentId: String, onMedia mediaId: String, success: EmptySuccessHandler?, failure: FailureHandler?)
 ```
 
 #### Like Endpoints - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/Like%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/likes/)
@@ -87,10 +90,10 @@ api.deleteComment(_ commentId: String, onMedia mediaId: String, failure: Failure
 api.likes(inMedia mediaId: String, success: SuccessHandler<[InstagramUser]>?, failure: FailureHandler?)
 
 /// Set a like on this media by the currently authenticated user.
-api.like(media mediaId: String, failure: FailureHandler?)
+api.like(media mediaId: String, success: EmptySuccessHandler?, failure: FailureHandler?)
 
 /// Remove a like on this media by the currently authenticated user.
-api.unlike(media mediaId: String, failure: FailureHandler?)
+api.unlike(media mediaId: String, success: EmptySuccessHandler?, failure: FailureHandler?)
 ```
 
 #### Tag Endpoints - [SwiftInstagram docs](https://andergoig.github.io/SwiftInstagram/Classes/Instagram.html#/Tag%20Endpoints) - [Official docs](http://instagr.am/developer/endpoints/tags/)
@@ -114,6 +117,9 @@ api.location(_ locationId: String, success: SuccessHandler<InstagramLocation>?, 
 
 /// Get a list of recent media objects from a given location.
 api.recentMedia(forLocation locationId: String, maxId: String? = nil, minId: String? = nil, success: SuccessHandler<[InstagramMedia]>?, failure: FailureHandler?)
+
+/// Search for a location by geographic coordinate (with latitude and longitude).
+api.searchLocation(latitude: Double? = nil, longitude: Double? = nil, distance: Int? = nil, facebookPlacesId: String? = nil, success: SuccessHandler<[InstagramLocation<String>]>?, failure: FailureHandler?)
 
 /// Search for a location by geographic coordinate.
 api.searchLocation(coordinates: CLLocationCoordinate2D? = nil, distance: Int? = nil, facebookPlacesId: String? = nil, success: SuccessHandler<[InstagramLocation<String>]>?, failure: FailureHandler?)
