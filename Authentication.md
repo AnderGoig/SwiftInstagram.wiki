@@ -1,3 +1,9 @@
+In order to **authenticate** Instagram users you have **two options** ✌️
+
+You can **use the included authentication method** in SwiftInstagram, which will handle the authentication process for you. **Or use your own one** and let SwiftInstagram know the access token.
+
+### SwiftInstagram authentication
+
 SwiftInstagram uses client side (implicit) authentication, so you must **uncheck** the option "**Disable implicit OAuth**" from the _Security_ tab of your [Instagram client](https://www.instagr.am/developer/clients/manage/).
 
 Copy the **Client ID** from your client and paste it inside your `Info.plist` file with `InstagramClientId` as the key. Do the same with your **redirection URI** and the `InstagramRedirectURI` key.
@@ -5,8 +11,6 @@ Copy the **Client ID** from your client and paste it inside your `Info.plist` fi
 <p align="center">
     <img src="https://rawgit.com/AnderGoig/SwiftInstagram/master/.assets/Info.plist-File.png" alt="Info.plist">
 </p>
-
-### Authentication
 
 ```swift
 let api = Instagram.shared
@@ -29,6 +33,14 @@ You can also specify the [login permissions](https://www.instagram.com/developer
 
 ```swift
 api.login(from: ..., withScopes: [.likes, .comments, .followerList], ... )
+```
+
+### Your own way
+
+As I said, is not mandatory to use the previous method. If you already own an access token you could just use the following:
+
+```swift
+Instagram.shared.storeAccessToken(<YOUR ACCESS TOKEN>)
 ```
 
 ## Next
