@@ -1,3 +1,9 @@
+---
+
+**IMPORTANT:** Most of the endpoints have been deprecated by Instagram and are no longer available. See the full list [here](https://www.instagram.com/developer/changelog/).
+
+---
+
 All of the following functions are very similar and straightforward, here's an **example** of retrieving recent media:
 
 ```swift
