@@ -17,7 +17,7 @@ source 'https://github.com/CocoaPods/Specs.git'
 platform :ios, '9.0'
 use_frameworks!
 
-pod 'SwiftInstagram', '~> 1.1.1'
+pod 'SwiftInstagram', '~> 1.1.2'
 ```
 
 Then, run the following command:
@@ -40,7 +40,7 @@ $ brew install carthage
 To integrate SwiftInstagram into your Xcode project using Carthage, specify it in your `Cartfile`:
 
 ```ogdl
-github "AnderGoig/SwiftInstagram" ~> 1.1.1
+github "AnderGoig/SwiftInstagram" ~> 1.1.2
 ```
 
 ### Manually
